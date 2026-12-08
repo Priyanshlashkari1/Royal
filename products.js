@@ -23,7 +23,7 @@ const ITEMS = [
   {
     "id": 4,
     "name": "Veeba Olive Oil Mayonnaise Dressing 300g",
-    "price": 2250,
+    "price": 225,
     "category": "Pastes, Mayonise, Dressings and",
     "image": "product-4.webp"
   },
